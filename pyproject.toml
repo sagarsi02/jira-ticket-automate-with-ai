@@ -1,0 +1,16 @@
+[project]
+name = "jira-ticket-automate-tool"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "atlassian-python-api>=4.0.7",
+    "commitizen>=4.13.9",
+    "langchain>=0.1.0,<0.3.0",
+    "langchain-openai>=0.1.0",
+    "openai>=1.10.0",
+    "pre-commit>=4.6.0",
+    "python-dotenv>=1.2.2",
+    "rich>=15.0.0",
+]

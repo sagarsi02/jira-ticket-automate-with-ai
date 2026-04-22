@@ -1,0 +1,289 @@
+<!DOCTYPE html><html><head>
+      <title>README</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.45/dist/katex.min.css">
+
+
+
+
+
+
+
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+
+<h1 id="jira-ticket-automate-tool">Jira Ticket Automate Tool </h1>
+<p>A conversational AI assistant that lets you manage Jira entirely through natural language in your terminal. Powered by LangChain + GPT-4o (OpenAI) with a Rich terminal UI.</p>
+<hr>
+<h2 id="what-it-does">What It Does </h2>
+<ul>
+<li>Search, create, update, and transition Jira issues by typing plain English</li>
+<li>Read and post comments, log work hours, assign issues</li>
+<li><strong>AI Vision</strong> — automatically analyzes image attachments on issues (screenshots, error logs, diagrams) using GPT-4o vision</li>
+<li>Maintains full conversation memory within each session</li>
+</ul>
+<hr>
+<h2 id="prerequisites">Prerequisites </h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python</td>
+<td>3.11 or higher</td>
+</tr>
+<tr>
+<td>Jira Cloud account</td>
+<td>with API token</td>
+</tr>
+<tr>
+<td>OpenAI account</td>
+<td>with API key (GPT-4o access)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="installation">Installation </h2>
+<h3 id="option-a--uv-recommended-fast">Option A — uv (recommended, fast) </h3>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token comment"># Install uv if you don't have it</span>
+<span class="token function">curl</span> <span class="token parameter variable">-LsSf</span> https://astral.sh/uv/install.sh <span class="token operator">|</span> <span class="token function">sh</span>
+
+<span class="token comment"># Clone the repo</span>
+<span class="token function">git</span> clone <span class="token operator">&lt;</span>repo-url<span class="token operator">&gt;</span>
+<span class="token builtin class-name">cd</span> jira-ticket-automate-tool
+
+<span class="token comment"># Create virtual environment and install dependencies</span>
+uv <span class="token function">sync</span>
+</code></pre><h3 id="option-b--pip">Option B — pip </h3>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token function">git</span> clone <span class="token operator">&lt;</span>repo-url<span class="token operator">&gt;</span>
+<span class="token builtin class-name">cd</span> jira-ticket-automate-tool
+
+python <span class="token parameter variable">-m</span> venv .venv
+<span class="token builtin class-name">source</span> .venv/bin/activate          <span class="token comment"># Windows: .venv\Scripts\activate</span>
+
+pip <span class="token function">install</span> <span class="token parameter variable">-e</span> <span class="token builtin class-name">.</span>
+</code></pre><hr>
+<h2 id="configuration--env-file">Configuration — <code>.env</code> File </h2>
+<p>Create a <code>.env</code> file in the project root (copy the block below) and fill in your credentials:</p>
+<pre data-role="codeBlock" data-info="env" class="language-env env"><code># ── OpenAI ─────────────────────────────────────────────────────────────────
+# Get from: https://platform.openai.com/api-keys
+OPENAI_API_KEY=sk-...your_openai_api_key...
+
+# ── Jira ───────────────────────────────────────────────────────────────────
+# Your Jira Cloud URL  (no trailing slash)
+JIRA_INSTANCE_URL=https://your-org.atlassian.net
+
+# The email you use to log in to Jira
+JIRA_USERNAME=you@yourcompany.com
+
+# Jira API token — generate at: https://id.atlassian.com/manage-profile/security/api-tokens
+JIRA_API_TOKEN=ATATT3xFf...your_jira_api_token...
+</code></pre><h3 id="how-to-get-each-value">How to get each value </h3>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Where to find it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>OPENAI_API_KEY</code></td>
+<td><a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> → Create new secret key</td>
+</tr>
+<tr>
+<td><code>JIRA_INSTANCE_URL</code></td>
+<td>Your browser URL when on Jira — e.g. <code>https://acme.atlassian.net</code></td>
+</tr>
+<tr>
+<td><code>JIRA_USERNAME</code></td>
+<td>The email address you log into Jira with</td>
+</tr>
+<tr>
+<td><code>JIRA_API_TOKEN</code></td>
+<td><a href="https://id.atlassian.com/manage-profile/security/api-tokens">id.atlassian.com → Security → API tokens</a> → Create API token</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Never commit <code>.env</code> to git.</strong> It is already listed in <code>.gitignore</code>.</p>
+</blockquote>
+<hr>
+<h2 id="running-the-tool">Running the Tool </h2>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token comment"># With uv</span>
+uv run python main.py
+
+<span class="token comment"># With pip / activated venv</span>
+python main.py
+</code></pre><p>You will see a welcome banner listing all 13 available tools, then a prompt where you can type freely.</p>
+<hr>
+<h2 id="example-commands">Example Commands </h2>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>You: Show me all open bugs in project DEV
+You: Create a Story in GP with summary "Add dark mode toggle" and priority High
+You: What is the status of DEV-42?
+You: Analyze ticket DEV-99          ← will also describe any image attachments
+You: Transition DEV-42 to In Progress
+You: Log 2h on DEV-42
+You: Add comment to DEV-42: Ready for review
+You: Assign DEV-42 to alice@company.com
+You: Show me all issues assigned to me in the current sprint
+</code></pre><p>Type <code>exit</code> or press <code>Ctrl-C</code> to quit.</p>
+<hr>
+<h2 id="switching-llms--using-anthropic-claude-instead-of-openai">Switching LLMs — Using Anthropic Claude Instead of OpenAI </h2>
+<p>The LLM is isolated to two files. Switching to Claude (or any other LangChain-supported model) requires changes only in those two places.</p>
+<h3 id="step-1--add-the-anthropic-package">Step 1 — Add the Anthropic package </h3>
+<p><strong>pyproject.toml</strong> — replace <code>langchain-openai</code> with <code>langchain-anthropic</code>:</p>
+<pre data-role="codeBlock" data-info="toml" class="language-toml toml"><code><span class="token key property">dependencies</span> <span class="token punctuation">=</span> <span class="token punctuation">[</span>
+    <span class="token string">"atlassian-python-api&gt;=4.0.7"</span><span class="token punctuation">,</span>
+    <span class="token string">"langchain&gt;=0.1.0,&lt;0.3.0"</span><span class="token punctuation">,</span>
+-   <span class="token string">"langchain-openai&gt;=0.1.0"</span><span class="token punctuation">,</span>
+-   <span class="token string">"openai&gt;=1.10.0"</span><span class="token punctuation">,</span>
++   <span class="token string">"langchain-anthropic&gt;=0.1.0"</span><span class="token punctuation">,</span>
+    <span class="token string">"python-dotenv&gt;=1.2.2"</span><span class="token punctuation">,</span>
+    <span class="token string">"rich&gt;=15.0.0"</span><span class="token punctuation">,</span>
+<span class="token punctuation">]</span>
+</code></pre><p>Then reinstall:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>uv <span class="token function">sync</span>        <span class="token comment"># or: pip install langchain-anthropic</span>
+</code></pre><h3 id="step-2--update-env">Step 2 — Update <code>.env</code> </h3>
+<p>Remove <code>OPENAI_API_KEY</code> and add your Anthropic key:</p>
+<pre data-role="codeBlock" data-info="env" class="language-env env"><code># Get from: https://console.anthropic.com/settings/keys
+ANTHROPIC_API_KEY=sk-ant-...your_anthropic_api_key...
+
+JIRA_INSTANCE_URL=https://your-org.atlassian.net
+JIRA_USERNAME=you@yourcompany.com
+JIRA_API_TOKEN=ATATT3xFf...your_jira_api_token...
+</code></pre><h3 id="step-3--update-configsettingspy">Step 3 — Update <code>config/settings.py</code> </h3>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token comment"># Before (OpenAI)</span>
+<span class="token keyword keyword-from">from</span> langchain_openai <span class="token keyword keyword-import">import</span> ChatOpenAI
+llm <span class="token operator">=</span> ChatOpenAI<span class="token punctuation">(</span>model<span class="token operator">=</span><span class="token string">"gpt-4o"</span><span class="token punctuation">,</span> temperature<span class="token operator">=</span><span class="token number">0</span><span class="token punctuation">)</span>
+
+<span class="token comment"># After (Anthropic)</span>
+<span class="token keyword keyword-from">from</span> langchain_anthropic <span class="token keyword keyword-import">import</span> ChatAnthropic
+llm <span class="token operator">=</span> ChatAnthropic<span class="token punctuation">(</span>model<span class="token operator">=</span><span class="token string">"claude-sonnet-4-6"</span><span class="token punctuation">,</span> temperature<span class="token operator">=</span><span class="token number">0</span><span class="token punctuation">)</span>
+</code></pre><p>Available Anthropic model IDs:</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>ID</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Sonnet 4.6</td>
+<td><code>claude-sonnet-4-6</code></td>
+<td>Best balance of speed and capability</td>
+</tr>
+<tr>
+<td>Claude Opus 4.7</td>
+<td><code>claude-opus-4-7</code></td>
+<td>Highest capability, slower</td>
+</tr>
+<tr>
+<td>Claude Haiku 4.5</td>
+<td><code>claude-haiku-4-5-20251001</code></td>
+<td>Fastest, lowest cost</td>
+</tr>
+</tbody>
+</table>
+<h3 id="step-4--update-image-analysis-in-toolsissue_toolspy">Step 4 — Update image analysis in <code>tools/issue_tools.py</code> </h3>
+<p>The current image analysis uses OpenAI's <code>image_url</code> format. Claude uses a different message format. Replace the <code>HumanMessage</code> construction inside <code>_analyze_images()</code>:</p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token comment"># Before (OpenAI format)</span>
+msg <span class="token operator">=</span> HumanMessage<span class="token punctuation">(</span>content<span class="token operator">=</span><span class="token punctuation">[</span>
+    <span class="token punctuation">{</span><span class="token string">"type"</span><span class="token punctuation">:</span> <span class="token string">"text"</span><span class="token punctuation">,</span> <span class="token string">"text"</span><span class="token punctuation">:</span> <span class="token string-interpolation"><span class="token string">f"...</span><span class="token interpolation"><span class="token punctuation">{</span>issue_key<span class="token punctuation">}</span></span><span class="token string">..."</span></span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">{</span><span class="token string">"type"</span><span class="token punctuation">:</span> <span class="token string">"image_url"</span><span class="token punctuation">,</span> <span class="token string">"image_url"</span><span class="token punctuation">:</span> <span class="token punctuation">{</span><span class="token string">"url"</span><span class="token punctuation">:</span> <span class="token string-interpolation"><span class="token string">f"data:</span><span class="token interpolation"><span class="token punctuation">{</span>mime<span class="token punctuation">}</span></span><span class="token string">;base64,</span><span class="token interpolation"><span class="token punctuation">{</span>b64<span class="token punctuation">}</span></span><span class="token string">"</span></span><span class="token punctuation">}</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+<span class="token punctuation">]</span><span class="token punctuation">)</span>
+
+<span class="token comment"># After (Anthropic format)</span>
+msg <span class="token operator">=</span> HumanMessage<span class="token punctuation">(</span>content<span class="token operator">=</span><span class="token punctuation">[</span>
+    <span class="token punctuation">{</span><span class="token string">"type"</span><span class="token punctuation">:</span> <span class="token string">"text"</span><span class="token punctuation">,</span> <span class="token string">"text"</span><span class="token punctuation">:</span> <span class="token string-interpolation"><span class="token string">f"...</span><span class="token interpolation"><span class="token punctuation">{</span>issue_key<span class="token punctuation">}</span></span><span class="token string">..."</span></span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">{</span>
+        <span class="token string">"type"</span><span class="token punctuation">:</span> <span class="token string">"image"</span><span class="token punctuation">,</span>
+        <span class="token string">"source"</span><span class="token punctuation">:</span> <span class="token punctuation">{</span>
+            <span class="token string">"type"</span><span class="token punctuation">:</span> <span class="token string">"base64"</span><span class="token punctuation">,</span>
+            <span class="token string">"media_type"</span><span class="token punctuation">:</span> mime<span class="token punctuation">,</span>        <span class="token comment"># e.g. "image/png"</span>
+            <span class="token string">"data"</span><span class="token punctuation">:</span> b64<span class="token punctuation">,</span>
+        <span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+<span class="token punctuation">]</span><span class="token punctuation">)</span>
+</code></pre><blockquote>
+<p><strong>No other files need changing.</strong> <code>agent/agent.py</code>, <code>agent/prompt.py</code>, <code>ui/cli.py</code>, and all other tool files are LLM-agnostic.</p>
+</blockquote>
+<hr>
+<h2 id="architecture">Architecture </h2>
+<p>For the complete end-to-end flow — layer responsibilities, data flow diagrams, image analysis pipeline, and how to add new tools — see:</p>
+<p><strong><a href="./ARCHITECTURE.md">ARCHITECTURE.md</a></strong></p>
+<p>Quick summary of layers:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>User input
+    │
+    ▼
+ui/cli.py           ← Rich REPL, reads input, displays response
+    │
+    ▼
+agent/agent.py      ← LangChain AgentExecutor + session memory
+    │
+    ▼
+config/settings.py  ← LLM instance (GPT-4o or Claude)
+    │
+    ▼
+tools/*.py          ← 13 @tool functions (search, create, comment, etc.)
+    │
+    ▼
+core/jira_client.py ← shared Jira singleton
+    │
+    ▼
+Jira Cloud REST API + OpenAI/Anthropic API
+</code></pre><hr>
+<h2 id="project-structure">Project Structure </h2>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>jira-ticket-automate-tool/
+├── main.py                  # Entry point
+├── .env                     # Your credentials (never commit)
+├── pyproject.toml           # Dependencies
+├── config/
+│   └── settings.py          # LLM setup + env vars  ← change LLM here
+├── core/
+│   └── jira_client.py       # Jira client singleton
+├── tools/
+│   ├── __init__.py          # ALL_TOOLS export
+│   ├── issue_tools.py       # search, get, create, update + vision  ← change image format here
+│   ├── project_tools.py
+│   ├── transition_tools.py
+│   ├── comment_tools.py
+│   ├── worklog_tools.py
+│   └── activity_tools.py
+├── agent/
+│   ├── prompt.py            # System prompt + ChatPromptTemplate
+│   └── agent.py             # AgentExecutor + history + run()
+└── ui/
+    └── cli.py               # Rich terminal UI
+</code></pre>
+      </div>
+
+
+
+
+
+
+
+
+
+    </body></html>

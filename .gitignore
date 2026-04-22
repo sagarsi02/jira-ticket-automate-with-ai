@@ -1,0 +1,8 @@
+.env
+__init__.py
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.log
+.venv/
